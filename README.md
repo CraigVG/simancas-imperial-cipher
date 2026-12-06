@@ -38,7 +38,7 @@ Validation compares both results byte for byte, checks the frozen key digest, re
 
 ## Method and credits
 
-Anthropic Claude orchestrated the project. OpenAI Codex and Google Gemini transcribed, decoded, collated and cross-reviewed the documents. The sign ledgers record editorial choices, agreements and remaining doubts. English translations and supplied word divisions are editorial interpretations.
+Three AI tools assisted under the author's direction. Anthropic Claude planned the work and judged which results to keep. OpenAI Codex and Google Gemini transcribed, decoded, collated and cross-reviewed the documents. Responsibility for the interpretation and final text rests with Craig Vander Galien. The sign ledgers record editorial choices, agreements and remaining doubts. English translations and supplied word divisions are editorial interpretations.
 
 The key draws on the Simancas compilation AGS Biblioteca D/00203 (also cited as AGS MPD D/00203), Aloys Meister (1906), María José Bertomeu Masiá (2009), and Satoshi Tomokiyo’s *Cryptiana*. Tomokiyo identified the cipher family and recorded trial readings of the opening lines of both documents, including the Italian opening *se si considera lo stato presente*. Cyphersolver catalogued the Eraso witness and tabulated the Simancas key. George Lasry’s work on other enciphered Simancas dispatches provides important historical and computational precedents. [Sources and credits](key/KEY.md)
 
