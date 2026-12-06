@@ -1,0 +1,71 @@
+image	cipher_line	position	codex_shape	codex_out	collated_shape	collated_out	category	note
+3	1	7	e.	ha	e-	he	misread	Crossed lower loop e- (he) -> hera (Figueroa spells era as hera in Spinola p. 246)
+3	2	18	rho	ha	eo	ho	misread	Published Imperial key eo=ho (hecho, not hecha); Codex mapped rho->ha
+3	4	2	a+	o	o+	ge	misread	Round o+ (ge) misread as a+ (o) -> magestad (not maostad)
+3	4	16	ap	n	a+	o	misread	o-cross before right-margin tear -> ynbio [a] (not ynbin)
+3	5	13	L.	ma	L:	mi	misread	Two dots clearly visible above L -> lo mismo (not lo masmo)
+3	6	15	fr-	fre	u_alt	u	misread	Scribal u-allograph (also at 2.02, 3.22) misread as fr- -> causa (not cafresa)
+3	7	1	cr-	re	cr-	cre	key_error	True cr- (circle-on-stem crossed) = published cre -> crecido (not recido); training_changes broke cr- to re
+3	8	4	cr-	re	g-	re	misread	Figure-8 crossed g- (re), distinct from cr- (cre) -> onbres
+3	8	8	L-	me	L.	ma	misread	Single dot above L -> su magestad (not sumeostad)
+3	8	9	a+	o	o+	ge	misread	o+ (ge) misread as a+ (o) -> su magestad
+3	10	5	gp	ru	8p	cu	misread	8p (cu) misread as gp (ru) -> escusado (not esrusado)
+3	10	16	gp	ru	8p	cu	misread	8p (cu) misread as gp (ru) -> escusar (not esrusar)
+3	11	12	rho	ha	eo	ho	misread	Published eo=ho -> hecho (not hecha)
+3	12	15	a+	o	o+	ge	misread	o+ (ge) misread as a+ (o) -> su magestad (not sumaostad)
+3	13	11	o-	g	o7	bo	misread	Published Meister o7=bo/vo misread as o- (g) -> boluntad (not gluntad)
+3	14	9	gp	ru	8p	cu	misread	8p (cu) misread as gp (ru) -> procuro (not proruco)
+3	14	10	g+?	co	go	ro	misread	Published go=ro (g+o) conflated with 8o (co) -> procuro (not proruco)
+3	14	15	gp	ru	8p	cu	misread	8p (cu) misread as gp (ru) -> escusar (not esrusar)
+3	15	15	6a	a	6.	la	misread	Clear dot above 6 -> en las manos (not en as manos)
+3	16	17	gp	ru	8p	cu	misread	8p (cu) misread as gp (ru) -> escusar (not esrusar)
+3	17	15	Xp?	pru	CLEARXL	«XL»	clear_numeral	Plaintext Roman numeral XL (=40), identical hand to XLV on img05 clear closing; misread as Xp?
+3	18	13	9	d	9	u	key_error	Bare 9=u in published key -> cada uno (not cada dno); 9 is homographic d/u in AGS D/00203
+3	21	5	rho	ha	eo	ho	misread	Published eo=ho -> hecho (not hecha)
+3	21	17	Lnul?	⟦Lnul⟧	NULL..	∅	null_rule	Subscribed double-dot null per AGS D/00203 rule (Nulo sera todo lo que tubiere dos puntos debajo)
+3	22	6	y-	se	n_tilde	ñ	misread	Distinct ñ allograph (looped y with bottom bar) misread as y- -> señor (not seseor)
+3	22	13	fr-	fre	u_alt	u	misread	Scribal u-allograph misread as fr- -> aunque (not afrenque)
+3	24	3	z:	zi	6-_dcurl?	les?	uncertain_ligature	Tight ligature resembling 6- (le) + dcurl (s) -> de los que les? podria benir; READING.md silently printed 'aquí' without brackets
+3	24	19	a+	o	o+	ge	misread	o+ (ge) misread as a+ (o) -> de la gente (not de la onte)
+3	25	18	of?	mue	7p	bu	misread	Published 7p=bu (7 with p-tail) misread as new sign of->mue -> se buelbe (not se mueelbe)
+3	28	4	g+?	co	go	ro	misread	Published go=ro (g+o) conflated with 8o (co) -> numero (not numeco)
+3	29	15	cr-	re	cr-	cre	key_error	True cr- (circle-on-stem crossed) = published cre -> creo (not reo)
+3	30	2	cr-	re	8-	ce	misread	8- (ce) misread as cr- -> necesario (not neresario)
+3	30	6	cr-	re	cr-	cre	key_error	True cr- (circle-on-stem crossed) = published cre -> crecer (not recer), directly beside 8- (ce)
+3	31	3	cr-	re	g-	re	misread	Figure-8 crossed g- (re), distinct from cr- (cre) -> sucediere
+4	2	18	dcurl	s	8-	ce	misread	Crossed 8- (ce) at line end misread as dcurl (s) -> como suceden (not como susden)
+4	4	15	a+	o	o+?	ge?	uncertain_ligature	Round o+ (ge/j) before a+ (o) -> a la geornada/jornada (not oornada)
+4	5	2	crossJ	us	u_alt	u	key_error	Scribal u-allograph misread as crossJ->us -> se ubiere (not se usbiere; cf. 2.02 acautelarse)
+4	5	5	cr-	re	g-	re	misread	Figure-8 crossed g- (re) -> ubiere
+4	6	6	y-	se	n_tilde	ñ	misread	Distinct ñ allograph -> señor (not seseor)
+4	7	1	8:	ci	pl:	pla	misread	Published pl- family (gamma-loop with dots, cf. imp-original.jpg & 5.01) misread as 8: (ci) -> platicado (not citicado)
+4	7	17	gp	ru	8p	cu	misread	8p (cu) misread as gp (ru) -> esecucion (not eserucion)
+4	9	18	gp	ru	8p	cu	misread	8p (cu) misread as gp (ru) -> esecucion (not eserucion)
+4	11	8	cr-	re	g-	re	misread	Figure-8 crossed g- (re) -> parece
+4	11	16	cr-	re	8-	ce	misread	8- (ce) misread as cr- -> necesidad (not neresidad)
+4	11	18	crossbelow?	⟦crossbelow⟧	NULL..	∅	null_rule	Subscribed double-dot null directly between si and dad -> necesidad
+4	13	5	cr-	re	g-	re	misread	Figure-8 crossed g- (re) in rrequiere, directly contrasting with cr- (cre) on same line!
+4	13	14	cr-	re	cr-	cre	key_error	True cr- (circle-on-stem crossed) = published cre -> secreto (not sereto)
+4	14	8	o-	g	o7	bo	misread	Published Meister o7=bo/vo misread as o- (g) -> nuebo gobierno (not nueg gobierno)
+4	15	1	X.	pra	X-	pre	misread	Horizontal crossbar through X (X- = pre) -> presente (not prasente)
+4	16	13	k..	⟦k..⟧	NULL..	∅	null_rule	Subscribed double-dot null (k with two dots below) -> habia de ser el que
+4	17	13	te..	⟦te..⟧	t-	te	false_null	Clean t- (te) at 3x zoom with NO subscribed double dots -> antes (dot below belongs to 4.18 e.)
+4	18	4	go?	ro	8o	co	misread	Published 8o=co/ço -> no se hiço (not no se hiro)
+4	20	3	cr-	re	g-	re	misread	Figure-8 crossed g- (re) -> fuere
+4	22	4	np.	⟦np.⟧	np	fu	false_null	Standard np (fu) with single upper speck, NOT a double-dot null -> fuese (not ⟦np.⟧ese)
+4	22	8	cr-	re	8-	ce	misread	8- (ce) misread as cr- -> necesario (not neresario)
+4	23	4	o-	g	o7	bo	misread	Published Meister o7=bo misread as o- (g) -> por aquel cabo (not cag; removes conjecture!)
+4	24	9	gp	ru	8o	co	misread	8o (co) identical to pos 5 & 8 on same line -> comigo (not rumigo)
+4	24	11	curz:	⟦curz:⟧	NULL..	∅	null_rule	Subscribed double-dot null oo.. whose two dots sit just above 4.25 pos 12-13
+4	25	12	L-..	⟦L-..⟧	L-	me	false_null	Clean L- (me) with no dots underneath (dots belong to 4.24 pos 11 null) -> sino que me d[i]jo
+4	25	14	xp	nu	3o	jo	misread	Textbook 3o (jo) from published key misread as xp (nu) -> sino que me d[i]jo (refutes [mandó?]; pos 13 literally v.=da, scribal dot-slip for v:=di)
+4	26	11	o-	g	o7	bo	misread	Published Meister o7=bo/vo misread as o- (g) -> pudiesen bolber (not glber; removes conjecture!)
+4	27	8	y-	se	n_tilde	ñ	misread	Distinct ñ allograph -> españa (not espasea)
+4	28	1	zoom?	⟦zoom⟧	NULL..	∅	null_rule	Tall curly G.. with two crisp subscribed dots; bottom flourish curls into 4.29 margin
+4	29	1	flourish?	⟦flourish⟧	DROP	∅	spurious_token	Left-margin tail of 4.28 pos 1 null G..; not a separate cipher sign on line 4.29
+4	30	6	of?	mue	7p	bu	misread	Published 7p=bu (7 with p-tail) misread as of->mue -> alguna burla (not muerla; removes conjecture!)
+5	1	6	gr.	gra	pl.	pla	misread	Published pl. (pla, gamma-loop with dot in imp-original.jpg) misread as gr. -> platicar (not graticar)
+5	1	10	6..	⟦6..⟧	NULL..	∅	null_rule	Subscribed double-dot null (6 with two crisp dots below) -> platicar con el
+5	2	2	cr-	re	g-	re	misread	Figure-8 crossed g- (re) -> parece
+5	2	9	cr-	re	g-	re	misread	Figure-8 crossed g- (re) -> fure (fuere)
+5	2	12	mo..	⟦mo..⟧	mo	s	false_null	Completely clean mo (s) at 3x zoom with NO dots below -> menester (not mene⟦mo..⟧ter)

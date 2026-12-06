@@ -1,0 +1,21 @@
+{
+  "title": "Two Habsburg cipher documents from Simancas",
+  "version": "1.0.0",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Vander Galien, Craig",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0002-7714-2210"
+    }
+  ],
+  "keywords": [
+    "historical cryptography",
+    "Habsburg correspondence",
+    "Archivo General de Simancas",
+    "Genoa",
+    "diplomatic transcription"
+  ],
+  "license": "cc-by-4.0",
+  "description": "Diplomatic readings, English translations, sign ledgers, contested readings and reproducible key tests for two Habsburg cipher documents: Gómez Suárez de Figueroa to Alba (1548) and the memorandum to Francisco de Eraso (probably 1552)."
+}

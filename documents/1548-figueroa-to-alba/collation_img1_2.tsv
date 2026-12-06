@@ -1,0 +1,57 @@
+image	cipher_line	position	codex_shape	codex_out	collated_shape	collated_out	category	confidence	note
+1	1	5	6.	la	6a	a	misread	certain	Bare 6 with no dot above at 300% zoom -> quaanto a la (Codex transposed dot from pos 6 to pos 5)
+1	1	6	6a	a	6.	la	misread	certain	Crisp single dot directly above 6 -> quaanto a la esecucion
+1	2	10	rho	ha	e-	he	misread	probable	Crossed lower loop matching published e- (he, cf. Meister CharlesV2.jpg & 3.01 hera), not eo (ho); scribal slip he[=ha]zer or hasty e. without dot
+1	2	15	of	‹mue?›	7p	bu	misread	certain	Published 7p=bu (7 with descending p-tail, identical to 3.25 buelbe & 4.30 burla) -> buesa (Vuestra)
+1	2	19	y-	se	nn	ñ	misread	certain	Published AGS D/00203 double-nn (=ñ, looped y with bottom horizontal bar, identical to 3.22/4.06 señor & 2.07/4.27 españa) -> buesa señoria
+1	2	21	8:	ci	g:	ri	misread	certain	Open-bottom g with two dots above (g:=ri, cf. 1.05 doria & 1.08 seria) -> buesa señoria (not seocia)
+1	4	5	pio	o	xp	nu	misread	certain	Textbook xp=nu (cf. 2.09 numero & 3.22 nueso) -> el [príncipe] nueso [señor] (not oeso)
+1	4	16	X.	pra	X-	pre	misread	certain	Crisp horizontal crossbar through X (X-=pre, cf. 4.15 presente) -> presencia (not prasencia)
+1	5	4	gr.	gra	pl.	pla	misread	certain	Published pl.=pla (gamma-loop with dot above in AGS D/00203, identical to 5.01 platicar) -> se platique (not gratique; replaces [pratique])
+1	5	15	cr-	re	g-	re	misread	certain	Shape-only correction: figure-8 crossed g- (re), distinct from published cr- (cre) -> andrea
+1	6	16	T:	‹tri?›	NULL..	∅	null_rule	certain	Capital T with two crisp subscribed dots (T..) per AGS D/00203 double-dot null rule -> y de el · ayuda
+1	6	18	c+	⟦c+⟧	Up	yu	misread	certain	Published AGS D/00203 yu glyph (U-cup + p-hook, parallel to -u p-tail series) -> ayuda (resolves unknown ⟦c+⟧)
+1	6	19	v:	di	v.	da	misread	certain	Single crisp dot above v at 400% zoom (v.=da) -> ayuda (not di)
+1	7	1	7	b	o7	bo	misread	certain	Published Meister o7=bo/vo (loop-on-left + 7) -> fabor (not fabr)
+1	8	10	Lo	mo	To	tro	misread	probable	Straight vertical stem + o matching AGS D/00203 To=tro; followed by g.=ra in scribal dittography o-tro-ra [=otra] mano
+1	8	11	8.	ca	g.	ra	misread	probable	Open curved g. (ra) contrasting with closed 8. (ca) directly below at 1.09.08 (acabar) -> otro-ra [=otra] mano
+1	9	2	gp	ru	8p	cu	misread	certain	Published 8p=cu misread as gp (ru) -> dificultoso (not difirultoso)
+1	9	8	g.	ra	8.	ca	misread	certain	Closed 8 with single dot above (8.=ca, identical to 1.10.20 acabar) -> acabar (not arabar)
+1	11	17	fr-	fre	u_alt	u	misread	certain	Scribal u-allograph (crossed tall J-loop, identical to 2.02 acautelarse/ciudad, 2.10 un, 3.06 causa, 3.22 aunque, 4.05 ubiere) -> de una parte (refutes conjectural [buena?])
+1	12	11	X.	pra	X-	pre	misread	certain	Crisp horizontal crossbar through X (X-=pre) -> di[=da]do prenda (replaces Codex conjecture [dado palabra?]; pos 9 literally has 2 dots v:=di)
+1	13	11	7	b	o7	bo	misread	certain	Published Meister o7=bo/vo -> estubo (not estub)
+1	13	13	cr-	re	cr-	cre	key_error	certain	True cr- (circle-on-stem crossed) = published cre -> creo (not reo; training_changes.json broke cr- to re)
+1	14	7	rho	ha	eo	ho	misread	certain	Published eo=ho (e + o loop) -> dicho (not dicha)
+2	1	21	cr-	re	8-	ce	misread	certain	Crisp 8- (ce, identical to 2.01.02) -> necesidad (not neresidad)
+2	2	7	crossJ	us	u_alt	u	key_error	certain	Scribal u-allograph misread as crossJ->us (same as 4.05.02 ubiere) -> acautelarse (not acaustelarse)
+2	2	15	fr-	‹fre?›	u_alt	u	misread	certain	Scribal u-allograph identical to 2.02.07 on same line -> ciudad (not cifredad)
+2	3	18	cr-	re	8-	ce	misread	certain	Crisp 8- (ce) -> sucecion (not surecion; removes [sucesión?] uncertainty)
+2	5	19	cr.	‹cra?›	oo	go	misread	certain	Curly oo/curz (go, identical to 4.21.05 negocio) -> negocio (not necracio)
+2	7	20	y-	se	nn	ñ	misread	certain	Published AGS D/00203 double-nn (=ñ) -> españa (not espasea)
+2	8	2	xp	nu	3p	ju	misread	certain	Published 3p=ju (3 + p-tail, contrasting with xp=nu directly below at 2.09.06 numero) -> juzgaba (not nurugaba)
+2	8	3	gp	ru	qp	z	misread	certain	Published qp=z (two descending loops side-by-side, already in key_frozen.json & AGS D/00203) -> juzgaba (not nurugaba)
+2	9	1	n-	fe	np	fu	misread	certain	Clear n with descending p-tail (np=fu, identical to 2.22.04 & 4.22.04) -> fuese (not feese)
+2	9	8	g+	‹co?›	go	ro	misread	certain	Published go=ro conflated with 8o (co, identical to 3.28.04 numero) -> numero (not numeco)
+2	10	4	fr-	‹fre?›	u_alt	u	misread	certain	Scribal u-allograph -> y un[=aun] mayor (not fren; manuscript omits a after y)
+2	11	1	y-	se	nn	ñ	misread	certain	Published AGS D/00203 double-nn (=ñ) -> conpañia (not conpaseia)
+2	11	4	-u:	⟦-u:⟧	NULL..	∅	null_rule	certain	Horizontal bar -- with two crisp subscribed dots (--..), literally illustrated as a null in AGS D/00203 top-right margin -> conpañia · a su
+2	11	7	{al:}	⟦{al:}⟧	CLEARal:	«al:»	clear_abbrev	certain	Plaintext abbreviation al: (=Alteza, identical to su al: on img01 clear lines 2 & 5) -> a su «al:» (resolves unknown)
+2	11	17	cr-	re	8-	ce	misread	certain	Crisp 8- (ce) -> suceder (not sureder)
+2	13	14	j:	ni	j.	na	misread	certain	Single crisp dot above j (j.=na) -> don fernando (not fernindo)
+2	14	2	cr-	re	8-	ce	misread	certain	Crisp 8- (ce) -> necesidad (not neresidad)
+2	15	7	6.	la	6:	li	misread	certain	Two crisp dots above 6 (6:=li) -> ytalianos (not ytalaanos; removes [italianos?] uncertainty)
+2	16	3	cr-	re	g-	re	misread	certain	Shape-only correction: figure-8 crossed g- (re), distinct from cr- (cre) -> lugares
+2	16	5	S-	‹ce?›	uo	y	misread	certain	Crisp cursive uo=y, identical to 2.15.05 directly above -> lugares y serbirse (not ce)
+2	16	17	y-	se	nn	ñ	misread	certain	Published AGS D/00203 double-nn (=ñ) -> españoles (not espaseoles)
+2	19	15	A.	pa	L.	ma	misread	certain	Flat-bottomed L with dot above (L.=ma, identical to 2.21.18 mas) -> mas abria (not pas abria)
+2	21	1	A.	pa	L.	ma	misread	certain	Flat-bottomed L with dot above (L.=ma) -> muchas mas (not muchas pas)
+2	21	10	6.	la	6a	a	misread	certain	Bare 6 with no dot above at 300% zoom -> toca a lo de aqui (not toca la lo de aqui)
+2	22	4	n-	fe	np	fu	misread	certain	Clear n with descending p-tail (np=fu) -> fuere (not feere)
+2	22	6	cr-	re	g-	re	misread	certain	Shape-only correction: figure-8 crossed g- (re), distinct from cr- (cre) -> fuere
+2	24	17	cr-	re	g-	re	misread	certain	Shape-only correction: figure-8 crossed g- (re), distinct from cr- (cre) -> parece
+2	27	20	a+	o	o+	ge	misread	certain	Round o+ (ge) misread as a+ (o, identical to 3.24.19 la gente) -> de la gente (not de la onte)
+2	28	18	9	d	9_u	u	key_error	certain	Homographic 9=u in AGS D/00203 (straight stem contrasting with curved 9=d at 2.28.20; same as 3.18.13 cada uno) -> ciudad (not ciddad)
+2	30	8	gp	ru	8p	cu	misread	certain	Published 8p=cu misread as gp (ru, same as 3.10/3.14/3.16) -> escusar (not esrusar)
+2	30	17	{am}	⟦{am}⟧	{am}	⟦{am}⟧	unattested_codeword	uncertain	Crisp Latin cursive 'am' absent from AGS D/00203 & K4.tsv; context strongly suggests unrecorded codeword for mas/pero (cf. Spinola p. 246), or Latin null like {et}; flagged uncertain
+2	31	2	cr-	re	8-	ce	misread	certain	Crisp 8- (ce) -> necesario (not neresario)
+2	31	20	cr-	re	8-	ce	misread	certain	Crisp 8- (ce) -> necesidad (not neresidad)
