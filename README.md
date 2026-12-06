@@ -1,5 +1,9 @@
 # Two Habsburg cipher documents from Simancas
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24907480.svg)](https://doi.org/10.5281/zenodo.24907480)
+
+Cite as: Vander Galien, Craig. *Two Habsburg cipher documents from Simancas* (version 1.0.0). Zenodo, 2026. https://doi.org/10.5281/zenodo.24907480
+
 In August 1548, the imperial ambassador in Genoa wrote privately to the Duke of Alba about who could secure the city before Prince Philip arrived. Three and a half years later, an Italian adviser answered questions carried by Francisco de Eraso for Emperor Charles V. This edition gives the Spanish and Italian texts, English translations, and the evidence for reading the cipher signs in both documents.
 
 | Document | Read the text | Check a passage |
